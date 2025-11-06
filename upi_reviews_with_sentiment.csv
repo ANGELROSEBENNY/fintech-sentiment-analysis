@@ -1,0 +1,15 @@
+app,review_text,sentiment,label
+PhonePe,PhonePe customer care is pathetic. They are themselves not very much aware of the app and how it integrates with the Ecommerce platforms.,-0.128,negative
+PhonePe,"Phone pay service achhi nahi hai kitani bar bataya fir bhi service nahi de rahe ,bolate hai ki 2 din nahi to 5 din me mil jayega but abhi 3 month ho gaye fir bhi phone pay ka box abhi nahi mila",-0.2023,negative
+PhonePe,Any time I make payment... Payment will stuck for 48 ... Or due to security reasons. Really bad service.,-0.5256,negative
+PhonePe,The worst gateway i have ever used. The dashboard does not even capture customer details.,-0.6249,negative
+GPay,"the ease of use, security features, and convenience of making quick and secure online and in-person transactions.",0.743,positive
+GPay,To be honest I like everything and it’s to hard to find any mistake,0.4588,positive
+GPay,The ease of use of adding various different cards either by manual input or by photograph.,0.3612,positive
+GPay,"I cant even add my own card with my name on it ..... saying its not the name they have, they wouldnt verify me.",0.0,neutral
+Paytm,Sometimes too many ads or promotion banners inside the app,0.0,neutral
+Paytm,Customer support can be slow at times,0.4019,positive
+Paytm,"Occasionally UPI payments fail, but rare",-0.2774,negative
+BharatPe,Very bad experience worst credit card feature i have seen. The app auto shutdown hang.,-0.762,negative
+BharatPe,Very poor service of speaker delivery and replacement policy of company.,-0.5256,negative
+BharatPe,"ease of use for digital payments, seamless integration of features, and ability to reduce cash transactions.",0.5859,positive
